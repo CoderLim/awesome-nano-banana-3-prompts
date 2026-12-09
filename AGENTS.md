@@ -78,7 +78,7 @@ The existing sync rewrites configured source shards from fetched upstream snapsh
 
 ## 5. User-facing presentation
 
-- README: actual upstream source images only, one unified curated image grid (no Image Generation / Reference Image Generation split in the featured section; at most 12 README previews) plus category links that still browse the two gallery directories. Keep the existing compact three-column featured layout.
+- README: actual upstream source images only, one unified curated image grid (no Image Generation / Reference Image Generation split in the featured section; at most 30 previews) plus category links that still browse the two gallery directories. Keep the existing compact three-column featured layout.
 - Category pages: vertically arranged cases (not a metadata table), title, one representative original image, complete eligible prompt in a single-line fenced `text` code block, compact linked creator attribution.
 - Prefer a source-labelled output image; retain two images only for a clearly identified original/edited pair. Never guess before/after roles. Default single image width 480 px, paired images 240 px each. Current pagination is 20 cases per page.
 - Keep full prompt text intact in JSON. For Markdown presentation only, collapse line breaks into spaces. Do not truncate or add ellipses to a complete displayed prompt. Use a safe fence length for prompts containing backticks; GitHub provides native horizontal scrolling and copy controls. If a prompt cannot be republished, link to its source instead.
@@ -145,7 +145,7 @@ Use [the local image reviewer](docs/local-image-review.md) via `npm run review:i
 
 Owner-supplied cases added manually at the owner's request are featured by default. Add each new case ID to `data/review/featured.json` as part of the same import, without removing existing selections; honor any explicit owner instruction not to feature a case and later manual unfeature decisions. Rebuild and check after the import. This default does not apply to automated or third-party collection batches.
 
-README featured previews prioritize explicit source-reported Nano Banana 3 model metadata, then related Nano Banana / Gemini image models, with category diversity and existing featured choices as tie-breakers (cap 12). If there are no related examples, fall back to the existing featured selections or legacy auto-selection. An explicit empty featured array suppresses the README grid. This README-only selection does not change the saved featured list or website export. Never treat source model metadata as independent verification. Preserve both gallery directories, category navigation and the three-column README layout. Rebuild both READMEs after changing selections. Do not reset featured choices during sync.
+README featured previews use `data/review/featured.json`: null keeps legacy auto-selection until the first manual pick; an array is authoritative, including an empty array. Local reviewer can feature/unfeature existing and pending cases; rendering includes only currently visible canonical gallery cases, with no auto-fill in manual mode. Preserve selection order across both galleries in one grid (cap 30), category navigation and the three-column README layout. Rebuild both READMEs after changing selections. Do not reset featured choices during sync. Do not automatically reorder manual selections by model or display model labels below featured cards.
 
 ## Template-level duplicate policy
 
