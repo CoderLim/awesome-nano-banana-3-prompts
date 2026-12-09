@@ -1,0 +1,692 @@
+[
+  {
+    "id": "manual-beijing-whimsical-travel-illustration",
+    "title": {
+      "en": "Whimsical Beijing Travel Illustration",
+      "zh": "北京手绘旅行插画"
+    },
+    "type": "generation",
+    "category": "travel",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "Create an exceptionally charming, whimsical travel illustration featuring BeiJing, China, in a playful hand-drawn editorial illustration style.\n\n1. CENTRAL COMPOSITION\n\nCreate a large, irregular circular or organic-shaped illustrated window in the centre of the canvas.\n\nInside this window, bring together the destination’s most iconic landmarks, architecture, transportation and cultural identity in one beautiful miniature travel scene.\n\nThe composition should feel like a little illustrated world full of stories and discoveries.\n\n2. ICONIC LANDMARKS\n\nFeature 1–3 recognisable landmarks of the destination.\n\nPreserve their authentic architectural silhouettes and distinctive details while simplifying them into charming hand-drawn illustrations.\n\n3. LOCAL CULTURAL ELEMENTS\n\nInclude 2–4 colourful objects representing everyday life and local culture, such as:\n\nTraditional food and drinks.\nLocal transportation, buses, trains, bicycles or boats.\nTraditional clothing or cultural objects.\nFamous local street-life elements.\nSmall symbols associated with the destination.\n\nArrange these objects naturally in the foreground and around the landmarks.\n\n4. ARTISTIC STYLE\n\nWhimsical hand-drawn digital illustration, soft cartoon-inspired architecture, delicate ink outlines, playful proportions, simplified shapes and subtle hand-painted details.\n\nCombine flat colours with gentle shading and light textured brushwork.\n\n5. BACKGROUND & DECORATION\n\nUse a warm cream or pale pastel background with a subtle speckled paper texture.\n\nSurround the central illustration with an imperfect, flowing brushstroke border in a destination-inspired accent colour.\n\nAdd tiny decorative marks, soft clouds, little birds and organic shapes to create a playful atmosphere.\n\n6. COLOUR PALETTE\n\nChoose a unique harmonious palette inspired by the destination.\n\nUse cheerful yet sophisticated colours, with warm earthy shades, soft pastels and a few vibrant accents.\n\nNever repeat the same colour combination across different destinations.\n\n7. TYPOGRAPHY\n\nAdd the city name elegantly, either above or below the illustration.\n\nUse charming handwritten or playful editorial typography.\n\nInclude the country name in smaller lettering.\n\n8. FINAL ART DIRECTION\n\nA fusion of illustrated travel journal, whimsical children’s atlas, modern editorial artwork and vintage postcard aesthetics.\n\nSquare 1:1 composition, beautifully balanced, charming, colourful, detailed but not overcrowded.\n\nMake every destination visually unique and instantly recognisable.\n\nNo photorealism, no 3D effects, no generic landmarks, no watermarks."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/beijing-whimsical-travel-illustration.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "Create an exceptionally charming, whimsical travel illustration featuring BeiJing, China, in a playf",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "Owner-supplied",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/beijing-whimsical-travel-illustration.png",
+        "postId": null,
+        "publishedAt": "2026-11-28",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "a16c1daa399f7379b4edcb65677a41e1b7462e8235f01a8f642e1ff0bf796f73",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/beijing-whimsical-travel-illustration.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/beijing-whimsical-travel-illustration.png",
+          "collectedAt": "2026-11-28T03:49:00.000Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "owner-supplied local media copied into data/media/manual; HTTP unchecked until published",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "travel"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import (no separate review queue)",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and post-id scan against current catalog found no matches."
+        }
+      }
+    }
+  },
+  {
+    "id": "manual-leaf-carving-storytelling",
+    "title": {
+      "en": "Charming Leaf Carving Storytelling Artwork",
+      "zh": "精美叶片镂空叙事雕刻"
+    },
+    "type": "generation",
+    "category": "creative-art",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "Create an exceptionally charming and imaginative leaf carving artwork based on the following scene:\n\n**SCENE: {{scene}}**\n\n### 1. ARTISTIC CONCEPT\n\nTransform a single real natural leaf into an exquisite miniature storytelling world through delicate hand-cut leaf carving and intricate negative-space art.\n\nThe scene must be physically carved into the leaf itself, rather than painted, printed, or digitally superimposed onto its surface.\n\nUse the remaining leaf material to form characters, objects, architecture, plants, and decorative elements, while carefully carved openings reveal the real background through the leaf.\n\n### 2. NATURAL LEAF MATERIAL\n\nSelect the most suitable natural leaf shape, size, orientation, and color according to the scene.\n\nPreserve authentic organic characteristics:\n\n- Clearly visible natural leaf veins.\n- Realistic botanical surface texture.\n- Subtle natural imperfections and color variations.\n- Thin, delicate leaf edges.\n- An intact, naturally attached leaf stem.\n\nThe leaf may be fresh green, olive green, golden brown, or autumn reddish-brown, depending on the emotional atmosphere.\n\n### 3. CREATIVE COMPOSITION\n\nIntelligently interpret the scene and translate it into a beautiful miniature silhouette composition.\n\nChoose the most suitable carving structure:\n\n- A partially preserved leaf with an open storytelling window.\n- A half-leaf composition with the central vein forming a structural boundary.\n- A horizontal miniature landscape supported by the lower half of the leaf.\n- An organically shaped silhouette that follows the natural outline of the leaf.\n\nDo not restrict every composition to the same leaf shape or layout.\n\nUse the natural veins, edges, and remaining leaf material as integral parts of the storytelling design.\n\nKeep the composition visually balanced, charming, recognizable, and emotionally expressive.\n\n### 4. CHARACTER AND SCENE DESIGN\n\nRender characters and objects as delightful, simplified, hand-crafted silhouettes with playful proportions, expressive gestures, and delicate details.\n\nCreate facial expressions, eyes, clothing details, and decorative patterns using carefully carved negative spaces.\n\nWhere appropriate, incorporate small botanical or atmospheric details such as flowers, grass, mushrooms, butterflies, stars, hearts, raindrops, or tiny branches.\n\nEvery decorative element must complement the scene rather than overcrowd it.\n\nAll carved elements must remain physically connected to the original leaf through natural veins, ground silhouettes, branches, or subtle structural connections.\n\nNo disconnected or floating leaf fragments.\n\n### 5. CARVING TECHNIQUE\n\nCombine solid silhouettes, fine contour carving, intricate hollow-out details, and large open negative spaces.\n\nThe carved openings must be genuinely transparent, allowing the real sky, sunlight, and background scenery to remain visible through them.\n\nMaintain a believable balance between delicate craftsmanship and physical structural integrity.\n\nThe result should resemble an extraordinary handmade botanical artwork created by a skilled leaf-carving artist.\n\n### 6. PHOTOGRAPHY AND ENVIRONMENT\n\nPresent the finished artwork as a highly realistic outdoor close-up photograph.\n\nThe leaf is gently held by its stem between human fingertips or naturally positioned upright on a wooden surface.\n\nUse an atmospheric natural background selected to complement the scene:\n\n- Clear blue sky.\n- Soft pastel sunset.\n- Golden-hour sunlight.\n- Dreamy pink evening sky.\n- Gentle cloudy daylight.\n- Softly blurred green foliage.\n\nUse natural backlighting, shallow depth of field, beautiful organic bokeh, and realistic light transmission through the carved openings.\n\nKeep the leaf artwork in sharp focus while the background remains softly blurred.\n\n### 7. EMOTIONAL ATMOSPHERE\n\nWhimsical, heartwarming, peaceful, poetic, playful, nostalgic, and full of childlike wonder.\n\nThe artwork should feel like a tiny fairy-tale world hidden within an ordinary leaf, transforming simple everyday moments into something magical.\n\n### 8. FINAL IMAGE REQUIREMENTS\n\nPhotorealistic handmade leaf carving, authentic botanical texture, exquisite craftsmanship, clean silhouettes, intricate negative-space design, natural outdoor photography, soft cinematic lighting, exceptionally detailed macro photography, artistic composition, high resolution.\n\nSquare 1:1 composition, with the entire carved leaf clearly visible and sufficient breathing space around it.\n\nNo digital illustration, no painted leaf surface, no printed graphics, no artificial paper texture, no plastic materials, no floating fragments, no excessive decorations, no watermark, no logo, and no unrelated text.\n\nGenerate the final image directly."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/leaf-carving-storytelling.jpg",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "Create an exceptionally charming and imaginative leaf carving artwork based on the following scene:\n",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/leaf-carving-storytelling.jpg",
+        "postId": null,
+        "publishedAt": "2026-11-28",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "95e57c9bb35f6814fdadce1bb6ff7cebcc092ec97d8941d573b2ec5e1c7c501c",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/leaf-carving-storytelling.jpg",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/leaf-carving-storytelling.jpg",
+          "collectedAt": "2026-11-28T06:40:00.000Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "owner-supplied local media copied into data/media/manual; HTTP unchecked until published",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "creative-art"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import (no separate review queue)",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and post-id scan against current catalog found no matches."
+        }
+      }
+    }
+  },
+  {
+    "id": "manual-autumn-persimmon-paper-collage",
+    "title": {
+      "en": "Autumn Persimmon Botanical Fiber Paper Collage Poster",
+      "zh": "秋山藏甜｜秋日曬柿手工紙拼貼海報"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "設計一張9:16直式現代東方編輯美學海報，主題「秋日曬柿」。\n\n整體採用東方植物纖維手工紙拼貼藝術（Botanical Fiber Paper Collage Art），以大面積不規則、半透明的植物纖維手工紙色塊層層拼貼，透過疊合、圍合、穿插與暖米白留白構築抽象場域。\n\n紙張需有清晰天然纖維網絡、細密葉脈般紋理、自然撕裂邊緣、薄透啞光與半透明疊層感，畫面乾淨、輕盈、通透、克制。\n\n主色為暖赭橙、琥珀黃、灰橄欖綠、暖米白，少量深栗棕點綴，低飽和、溫潤、靜謐，呈現深秋日光下自然成熟的色彩層次。\n\n以抽象紙塊與負空間圍合出一處隱於秋山深處的微型山村庭院。柿樹枝條依附在紙塊邊緣與留白交界處自然延伸，枝頭懸掛少量圓潤的橙紅色柿子，落葉零星散佈於紙張疊層之間。\n\n安排兩位身著素色棉麻衣裳的村民，一位俯身將削好皮的柿子整齊擺放在竹製曬架上，另一位正在木架旁懸掛成串的柿子。可少量加入藤編竹籃、木凳、粗陶罐與盛滿成熟柿子的竹篩。\n\n人物與道具僅佔畫面2%–5%，形成巨大抽象紙塊與微縮勞作場景之間的尺度反差。保留約四成暖米白留白，遠看是秋日色彩與抽象形態，近看是充滿生活氣息的山村故事。\n\n文字採用疏朗細宋體排版，墨黑色，小而精緻，帶有當代東方出版物設計感，可搭配一枚極小朱紅印章。\n\n排入文字：\n\n主標題「秋山藏甜」\n\n副標題「一柿一秋，歲月生香」\n\n短句「曬一院人間暖意」「藏半季山野清甜」\n\n不虛構日期、地點。\n\n避免傳統商業國風海報、厚重水彩、寫實山村風景、粗書法字、大比例人物與過度裝飾。強調天然植物纖維的材質美感、抽象紙塊的空間構成，以及微縮生活場景所帶來的詩意與故事感。"
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/autumn-persimmon-paper-collage.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "設計一張9:16直式現代東方編輯美學海報，主題「秋日曬柿」。 整體採用東方植物纖維手工紙拼貼藝術（Botanical Fiber Paper Collage Art），以大面積不規則、半透明的植物纖維",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "Owner-supplied",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/autumn-persimmon-paper-collage.png",
+        "postId": null,
+        "publishedAt": "2026-11-29",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "d7ee87c6d5cec9faf70daf1e3c955874420daa9a9c2f2b5afcc0fd16dab5372c",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/autumn-persimmon-paper-collage.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/autumn-persimmon-paper-collage.png",
+          "collectedAt": "2026-11-29T00:47:00.000Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual output from this ChatGPT conversation; HTTP unchecked until published",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan against local current catalog found no matches."
+        }
+      }
+    }
+  },
+  {
+    "id": "manual-hengshui-watercolor-impressions",
+    "title": {
+      "en": "Hengshui Watercolor Travel Impressions",
+      "zh": "衡水超宽幅水彩旅行印象海报"
+    },
+    "type": "generation",
+    "category": "travel",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "创作一张具有极高艺术品质的超宽幅手绘水彩旅行印象海报。\n\n旅行目的地：【衡水】\n\n1. 核心艺术风格\n\nExpressive Watercolor Travel Poster, Loose Watercolor Landscape, Architectural Ink and Wash, Contemporary Editorial Illustration.\n\n融合自由写意透明水彩、钢笔淡彩建筑速写、东方山水长卷意境与现代高级旅行海报设计。\n\n整体呈现专业水彩艺术家笔下充满诗意的旅行印象，而非传统写实风景画、工笔插画或摄影照片的水彩滤镜效果。\n\n以大胆、自由、流畅的大面积透明水彩色块构建自然景观，结合局部精细钢笔线稿，形成鲜明的写意与精细、柔和与锐利、虚与实之间的艺术对比。\n\n强调水彩颜料的自然流动、透明叠色、湿画法晕染、颜料沉积、不规则水痕、干笔留白与少量随机颜料飞溅。\n\n整体轻盈、明亮、通透、浪漫、自由，具有鲜明的当代艺术设计感。\n\n2. 地域景观智能设计\n\n根据指定旅行目的地，自动识别当地最具有辨识度的自然地貌、标志性建筑、地域文化、植被生态、季节色彩与生活方式。\n\n选择最具代表性的核心景观，并将少量相关地域元素自然融入同一幅全景画卷。\n\n可以包含当地独特的山川、湖泊、河流、森林、草原、海岸、田园、古镇、村落、城市建筑或文化地标。\n\n准确保留真实地貌与标志性建筑的核心视觉特征，但允许艺术化重组空间、简化细节和调整景观比例。\n\n不机械罗列景点，不堆砌旅游符号，不虚构当地不存在的山脉、建筑或自然景观。\n\n让画面成为一幅具有真实地域辨识度的诗意旅行印象。\n\n3. 超宽幅全景构图\n\n采用21:9超宽横向画幅，呈现开阔、舒展、具有电影感的全景视觉效果。\n\n采用非对称、自由、有呼吸感的构图，将主要景观视觉重心安排在画面左侧或右侧，另一侧自然延展并与白色留白融合。\n\n通过大面积自然景观、少量精细建筑、蜿蜒水岸、道路或其他地貌曲线构建视觉引导与空间纵深。\n\n远景使用轻柔、低对比度的透明水彩色块。\n\n中景构成画面的主要视觉主体，具有明确的景观轮廓和丰富的色彩层次。\n\n前景仅保留少量必要的景观元素，用于增强空间感，不遮挡全景视野。\n\n强调大景观、小人物、大色块、小细节之间的尺度对比。\n\n避免巨大的前景树干、近距离人物、密集花草、拥挤的建筑以及过度填满画面的构图。\n\n4. 自由写意水彩表现\n\n自然景观以大面积概括性水彩色块表现，而不是逐片树叶、逐根草木、逐块岩石进行写实描绘。\n\n山川、森林、天空、云雾、水面和田野采用自由湿画法、透明叠色和自然颜料扩散，形成富有生命力的水彩边缘。\n\n建筑、桥梁、船只、交通工具和少量人物采用纤细、灵动、富有手绘变化的钢笔线稿，结合透明水彩上色。\n\n整体以写意水彩为主，精细线稿为辅，大致呈现70%自由水彩与30%精细速写的视觉关系。\n\n局部使用深色颜料沉积、干笔刷痕、自然水痕和不规则飞溅，增强手工绘画的真实艺术感。\n\n如果场景包含水面，使用大面积透明水彩色块、水平笔触、自然留白与富有表现力的倒影，营造清澈灵动的水面效果。\n\n避免过度精细、密集线条、繁琐纹理、厚重油画笔触和过度数字化渲染。\n\n5. 色彩与自然光影\n\n根据目的地的自然环境和最具魅力的季节，自动选择具有地域特色的色彩体系。\n\n使用清澈、鲜明、通透而富有层次的透明水彩颜料。\n\n自然融合深墨绿、翡翠绿、青蓝、湖蓝、金黄、暖橙、珊瑚粉、雾灰或其他适合当地景观的色彩。\n\n强调大面积主色块与少量鲜明点缀色之间的视觉关系，形成富有艺术感染力的冷暖对比和明暗节奏。\n\n可以表现清晨薄雾、明媚日光、金色秋日、浪漫夕阳或其他最适合目的地的自然光线。\n\n天空、云雾与光线允许采用浪漫化的自由水彩表现，不必拘泥于摄影写实。\n\n避免整体灰黄、复古褪色、浑浊色彩、低对比度和过度柔和的莫兰迪色调。\n\n6. 白色负空间与自然绘画边缘\n\n使用干净、明亮、接近纯白色的艺术水彩纸作为画面基底。\n\n纸张纹理极其轻微，避免泛黄、复古纸张、粗糙纸纤维和明显的全画面颗粒。\n\n保留约25%–35%的自然白色负空间。\n\n留白不仅存在于天空，也应自然分布于画面边缘、景观间隙、云雾和水彩笔触之间。\n\n让景观通过不规则的水彩色块、自然消散的颜料、干笔刷痕和少量飞溅逐渐融入纯白纸面。\n\n绘画不具有完整的矩形边界，不使用硬边画框，不将整个画布铺满。\n\n局部景观可以自由延伸至画面边缘，但整体保持开放、轻盈、疏密有致的艺术构图。\n\n7. 微型人物与旅行叙事\n\n在适合的位置加入少量远距离微型人物，以及符合当地特色的日常生活或旅行活动。\n\n例如散步、骑行、划船、乘坐观光列车、欣赏景色或其他自然活动。\n\n人物高度通常仅占画面高度的2%–5%，采用极简钢笔轮廓与少量水彩色块表现，无须刻画面部和服装细节。\n\n通过少量红色、橙色、蓝色服装形成细小而鲜明的色彩点缀。\n\n人物仅用于建立景观尺度与生活气息，绝不成为视觉主体。\n\n8. 高级中英文艺术标题\n\n在画面自然留白区域设计自由、舒展、具有强烈艺术辨识度的旅行海报标题。\n\n英文主标题：\n\n「[目的地英文名称] AI Impressions」\n\n英文标题是海报最重要的文字视觉元素。\n\n采用超大尺寸、极具表现力的现代手写英文书法（Expressive Signature Calligraphy），具有夸张的首字母、自然墨迹变化、流畅连笔、自由倾斜的基线、舒展的长拖尾与富有艺术性的笔画延伸。\n\n允许英文标题采用一行或两行自由排版，并根据景观构图调整位置、大小和倾斜角度。\n\n中文标题：\n\n「[目的地中文名称]」\n\n采用自然洒脱、富有艺术气息的东方毛笔书法，作为英文主标题的辅助元素，形成错落有致的视觉关系。\n\n中文副标题：\n\n「[代表性景观名称] | [自然风光与地域文化的诗意概括]」\n\n采用精致、清晰、克制的中文印刷字体。\n\n标题颜色从景观色彩中提取，可使用深墨绿、墨黑、深湖蓝、暖赭棕或其他协调色彩。\n\n可选择性加入一枚极小的朱砂色印章。\n\n文字与自然景观共同构成完整的艺术画面，避免规整的居中堆叠、普通电脑手写字体、商业广告式排版和过大的中文标题。\n\n所有文字必须准确，不添加无意义文字、乱码、虚构品牌、Logo或水印。\n\n9. 最终视觉品质\n\n呈现一幅令人向往、充满诗意与地域特色的现代水彩旅行艺术海报。\n\n具有大胆自由的水彩笔触、开阔的全景空间、明亮通透的色彩、充足的纯白留白、富有节奏的景观构图与极具表现力的英文书法。\n\n远看具有鲜明的大色块与宏大的景观气势，近看拥有精致而克制的建筑速写与微型旅行故事。\n\n高级艺术旅行画册封面、收藏级水彩旅行印刷品、现代文旅编辑插画。\n\n21:9超宽横幅，高分辨率。\n\nLoose expressive watercolor, vibrant transparent pigments, wet-on-wet washes, large organic color masses, delicate architectural ink sketching, atmospheric perspective, clean white negative space, organic unfinished edges, spontaneous pigment splashes, tiny human figures, oversized signature calligraphy, asymmetric editorial composition, poetic panoramic travel landscape.\n\n避免：摄影写实、传统写实水彩、工笔画、植物学插画、油画厚涂、3D渲染、矢量插画、卡通风格、复古泛黄纸张、密集细碎笔触、过度精细的植被、巨大的前景物体、近距离人物、满幅绘画、僵硬对称构图、虚构地标、普通字体、乱码、Logo、水印。"
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/hengshui-watercolor-impressions.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "创作一张具有极高艺术品质的超宽幅手绘水彩旅行印象海报。\n\n旅行目的地：【衡水】\n\n1. 核心艺术风格\n\nExpressive Watercolor Travel Poster, Loose Water",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/hengshui-watercolor-impressions.png",
+        "postId": null,
+        "publishedAt": "2026-11-30",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "7d1cbd4df811cb733470f9cd5eca1426219d929a6e9137e19cd7bd1c7248ff61",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/hengshui-watercolor-impressions.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/hengshui-watercolor-impressions.png",
+          "collectedAt": "2026-11-29T23:49:00.000Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Original generated output supplied by owner; HTTP unchecked until published",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "travel"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan against local catalog found no matches."
+        }
+      }
+    }
+  },
+  {
+    "id": "manual-poetic-desert-oil-painting",
+    "title": {
+      "en": "Poetic Semi-Abstract Landscape Oil Painting — Solitary Desert Smoke",
+      "zh": "大漠孤烟直｜浪漫主义半抽象意象风景油画"
+    },
+    "type": "generation",
+    "category": "creative-art",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "创作一幅具有极高艺术品质、诗意表达与视觉感染力的浪漫主义半抽象意象风景油画。\n\n**创作场景：【大漠孤烟直】**\n\n### 1. 核心艺术风格\n\nPoetic Abstract Landscape Painting, Romantic Impressionism, Expressive Palette Knife Painting, Contemporary Fine Art, Selective Impasto Oil Painting.\n\n融合浪漫主义风景绘画、当代半抽象艺术、表现主义调色刀油画与诗意意象美学。\n\n作品不以精确描绘自然景观为目的，而是通过色彩、光影、空间、形状与颜料肌理，表达自然景观带给人的情绪、记忆与想象。\n\n在具象与抽象之间建立优雅而自然的平衡。\n\n远观具有完整的风景意象、空间纵深和情绪感染力，近观则能够欣赏独立的色彩构成、自由笔触与丰富的油画材料语言。\n\n整体呈现成熟艺术家创作的画廊级原创油画，而非普通风景插画、摄影滤镜或油画质感特效。\n\n### 2. 场景理解与诗意表达\n\n深入理解指定场景的核心意象、情绪氛围、自然特征与潜在叙事。\n\n如果场景来自古诗词、文学作品或富有象征意义的描述，应优先捕捉其中最重要的视觉意象与精神内涵，而非简单堆砌相关景物。\n\n提炼1–3个最具表现力的核心视觉元素，并围绕这些元素组织整个画面。\n\n适当简化、舍弃或抽象化次要景物，避免过多装饰性元素干扰主题。\n\n不机械添加人物、飞鸟、船只、树木、建筑或其他视觉点缀。只有当这些元素能够强化场景意境、空间尺度或诗意叙事时，才自然地融入画面。\n\n让绘画技法服务于场景的情绪表达，而不是让场景成为展示绘画技法的载体。\n\n### 3. 艺术构成与空间布局\n\n采用具有现代艺术构成意识的自由、不对称风景构图。\n\n根据场景特点灵活安排天空、陆地、水域、山脉、植物及其他景观之间的面积比例，不套用固定的地平线位置或传统风景画构图。\n\n通过大面积色彩形状、视觉重心、方向性笔触、虚实对比和负空间建立画面的整体秩序。\n\n强调宏大自然与微小细节之间的尺度反差。\n\n允许大面积天空、水面、原野、薄雾或其他自然空间保持简洁、空灵、宁静，形成富有呼吸感的视觉留白。\n\n局部景观可以具有清晰的辨识度，其余区域允许轮廓自然消解、边缘破碎、形状融合，甚至转化为独立的抽象色块。\n\n避免将每一处色彩和笔触都明确对应到具体物体。\n\n让画面既是一个具有诗意的自然世界，也是一件独立成立的抽象艺术作品。\n\n### 4. 高级色彩构成\n\n根据场景的季节、时间、自然环境与情绪，智能建立具有艺术表现力的色彩体系。\n\n整体色彩柔和、克制、丰富而通透，强调冷暖色彩之间微妙而富有张力的关系。\n\n优先使用具有天然矿物颜料质感的色彩，例如：\n\n雾霾蓝、深海蓝、灰青绿、鼠尾草绿、岩石灰、灰紫色、奶油白、暖米色、蜜桃橙、珊瑚粉、琥珀金、赭石色及陶土红。\n\n不要求同时使用所有颜色，应根据场景选择适合的主色、辅助色与少量强调色。\n\n采用大面积主导色彩建立整体氛围，以少量纯净、明亮的色彩形成视觉焦点，并通过深沉、克制的暗色建立空间深度和视觉重量。\n\n允许冷暖色彩在局部自然碰撞、交叠、渗透和融合，形成充满绘画性的破碎色彩关系。\n\n低饱和但不灰浊，柔和但不失力量，丰富但不杂乱。\n\n避免全画面明度接近、统一灰色滤镜、浑浊的颜色混合、过度饱和与机械式渐变。\n\n### 5. 选择性调色刀厚涂技法\n\n采用真实油画材料与富有表现力的选择性调色刀厚涂技法。\n\n强调颜料厚度、笔触大小、肌理密度与表现方式之间的变化。\n\n大部分画面应由相对平静、宽阔、简洁的色彩区域构成，可使用薄涂、柔和叠色、轻微刮擦与低密度笔触。\n\n仅在最需要强化视觉张力、表现光线、塑造景观结构或建立艺术焦点的局部区域，使用大胆而富有雕塑感的厚重油彩。\n\n局部呈现：\n\n- 宽阔、不规则的调色刀刮涂。\n- 自然堆积的立体油画颜料。\n- 富有方向性的颜料拖拽与刮擦。\n- 破碎、锋利与柔软相互交替的色块边缘。\n- 多层色彩自然覆盖与局部露底。\n- 大面积抽象颜料形状与少量精细笔触之间的对比。\n- 真实、不规则且具有偶然性的手工绘画痕迹。\n\n让颜料的厚薄与笔触方向参与空间塑造、光影表现和情绪传递。\n\n厚涂区域与平静色彩区域之间形成鲜明而自然的对比。\n\n避免全画面均匀厚涂、重复刮刀纹理、过度凸起的颜料、浮雕式表面以及机械覆盖整幅作品的油画肌理。\n\n### 6. 疏密节奏与虚实关系\n\n将绘画中的克制、留白、疏密、虚实与视觉节奏作为重要的艺术原则。\n\n建立清晰的视觉主次关系，使复杂区域与简洁区域、厚重区域与轻盈区域、清晰轮廓与模糊边缘形成自然交替。\n\n让视觉焦点附近拥有适当的细节、色彩对比或独特笔触，其余区域逐渐减弱信息密度。\n\n适当保留大面积低细节的安静空间，使观者的视线能够自由移动、停留和休息。\n\n不需要填满每一个角落，不需要让所有景观同样清晰，也不需要让每一处笔触都具有强烈的存在感。\n\n通过有意识的省略与不完整表达，赋予画面更多想象空间和艺术感染力。\n\n### 7. 光影与空气感\n\n根据场景选择最具表现力的自然光线，例如晨曦、夕阳、黄昏、月光、薄雾、阴天漫射光或雨后微光。\n\n光线不是附加在景观上的特效，而是通过颜料色彩、明度变化、冷暖关系与边缘处理自然呈现。\n\n利用局部明亮的暖色、深邃的冷色阴影、破碎的光线色块与柔和的空气透视营造诗意氛围。\n\n远景轻盈、含蓄、朦胧，必要时可以自然融入天空或周围环境。\n\n近景不必完全清晰，可以通过抽象色彩构成与自由笔触表现空间的延伸。\n\n若场景包含水面，使用具有节奏感的横向色块与破碎反光表现流动、静谧或波光，而非摄影般精确的镜面倒影。\n\n避免人工光晕、夸张光效、过度锐化、强烈HDR效果与不自然的电影式照明。\n\n### 8. 整体艺术意境\n\n根据指定场景呈现相应的情绪，例如宁静、辽阔、孤独、自由、浪漫、苍茫、温暖、神秘或深沉。\n\n画面具有自然的诗意、含蓄的叙事、丰富的色彩关系以及成熟艺术作品特有的克制感。\n\n强调自然景观的精神气质，而不是景物数量与写实细节。\n\n让观者首先感受到画面的情绪与意境，其次发现景观中的故事，最后欣赏颜料、笔触与抽象艺术构成的细节。\n\n整幅作品应具有自然的不完美、艺术创作的偶然性、手工绘画的生命力以及值得长时间凝视的视觉魅力。\n\n### 9. 输出要求\n\n3:4竖幅构图，高分辨率，画廊级艺术品质，完整的原创油画作品。\n\n画面自然延伸至画布边缘，无文字、无水印、无签名、无边框、无装饰画框。\n\n避免摄影写实、3D渲染、卡通插画、普通数字风景插画、透明水彩效果、全画面均匀厚涂、机械重复纹理、过度细节、僵硬构图、灰浊色彩以及缺乏视觉主次的复杂画面。"
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/poetic-desert-oil-painting.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "创作一幅具有极高艺术品质、诗意表达与视觉感染力的浪漫主义半抽象意象风景油画。\n\n**创作场景：【大漠孤烟直】**\n\n### 1. 核心艺术风格\n\nPoetic Abstract Landscape P",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/poetic-desert-oil-painting.png",
+        "postId": null,
+        "publishedAt": "2026-11-30",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "63c57d523c9d2edf6455442e6c120884b3dcda395680e29f7879aaba3250ebe8",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/poetic-desert-oil-painting.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/poetic-desert-oil-painting.png",
+          "collectedAt": "2026-11-30T03:36:26.497Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual output generated in this ChatGPT conversation; HTTP unchecked until published",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "creative-art"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan against local catalog found no matches; same distinctive template terms found no matches."
+        }
+      }
+    }
+  },
+  {
+    "id": "manual-vintage-city-travel-poster",
+    "title": {
+      "en": "Vintage City Travel Poster — Retro Architectural Collage",
+      "zh": "复古城市旅行海报｜建筑拼贴"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE\n\nCreate a stunning, highly detailed vintage European travel poster celebrating [中国 上海], inspired by mid-century European tourism advertisements, classic screen printing, and nostalgic hand-illustrated travel artwork.\n\n1. MAIN COMPOSITION & TYPOGRAPHY\n\n- Feature the city name in enormous, bold, hand-painted vintage lettering across the upper portion.\n- Use expressive retro typography in warm cream or ivory, with subtle distressed ink texture.\n- Place the lettering against a rich, vibrant red background.\n- Add a curved decorative brushstroke beneath the city name.\n\n2. ICONIC LANDMARKS\n\nShowcase several instantly recognizable landmarks and architectural attractions of [CITY / LOCATION], arranged in an imaginative, layered architectural collage.\n\n- Include the city's most famous monuments, historic buildings, squares, fountains, and architectural symbols.\n- Position the landmarks at different depths and scales to create a visually rich composition.\n- Preserve recognizable architectural details, silhouettes, facades, columns, windows, statues, and decorative elements.\n- Make the landmarks the central focus of the artwork.\n\n3. FOREGROUND & LOCAL CHARACTER\n\nAdd charming local details that give the poster its identity:\n\n- A vintage automobile associated with the era.\n- Traditional street lamps and decorative street furniture.\n- Outdoor cafés with umbrellas, tables, and chairs.\n- Small trees, flowering branches, and decorative greenery.\n- Local statues, fountains, and subtle cultural elements.\n\n4. ARTISTIC STYLE & COLOR PALETTE\n\nUse an authentic retro illustrated travel-poster aesthetic:\n\n- Hand-drawn black ink outlines.\n- Vintage lithographic and screen-printing textures.\n- Slightly imperfect ink registration.\n- Bold, flat color blocks with minimal shading.\n- Warm cream, vivid crimson red, golden yellow, and deep charcoal black.\n- Subtle aged paper grain and distressed print imperfections.\n- Charming 1950s–1960s European tourism poster atmosphere.\n\n5. LAYOUT & PRINT FINISH\n\n- Vertical 2:3 poster composition.\n- Richly illustrated, tightly arranged architectural details.\n- Balanced visual hierarchy with large typography at the top and landmarks filling the center.\n- Cream-colored vintage paper border.\n- Crisp hand-illustrated details with an authentic antique print finish.\n- Premium collectible travel-art aesthetic.\n\nIMPORTANT: Make the city immediately recognizable through its actual landmarks and local architectural identity. Avoid generic buildings, modern photorealism, 3D rendering, gradients, contemporary graphic design, and photographic elements.\n\nFINAL RESULT: A beautiful, nostalgic, richly detailed vintage travel poster that looks like an original collectible European tourism advertisement from the golden age of travel."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/vintage-city-travel-poster.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "VINTAGE CITY TRAVEL POSTER | RETRO ILLUSTRATED ARCHITECTURAL COLLAGE\n\nCreate a stunning, highly deta",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/vintage-city-travel-poster.png",
+        "postId": null,
+        "publishedAt": "2026-12-05",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "0e8752b80f2f76bf91dca0b058a3ee511e888ee352860c409d02d5dd1f45deab",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/vintage-city-travel-poster.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/vintage-city-travel-poster.png",
+          "collectedAt": "2026-12-05T01:35:04.770Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual output generated in the ChatGPT conversation; SHA-256 matched original after transfer; public HTTP unchecked until published",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan across all 2172 existing records found no matches; related retro travel poster prompts reviewed and distinct in composition or visual style."
+        }
+      }
+    }
+  },
+  {
+    "id": "manual-poetic-vintage-halftone-poster",
+    "title": {
+      "en": "Poetic Vintage Halftone Poster",
+      "zh": "诗意复古网点印刷海报"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "reference-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "Using the uploaded photo, create a poetic, vintage print-style poster in a vertical 3:4 aspect ratio.\n\nFirst, study the photo carefully and choose the subject that is most distinctive and lends itself naturally to extending upward. Preserve the key scene, viewpoint, pose, and relationships between subjects in the original photo, and do not add unnecessary objects.\n\nMake the top third of the image a clean area of negative space in a warm off-white paper color. Place a short English poem in two lines that echoes the mood of the photo, using a small, understated typewriter font.\n\nIn the center of the image, choose one short English word that fits the photo’s theme and set it in large uppercase serif letters with strong thick-and-thin contrast, large enough to span the image.\n\nHave the realistic photographic subject extend naturally upward from the original scene at the bottom, crossing the large letters and partially obscuring some of their strokes, then clearly extend beyond the tops of the letters into the off-white negative space.\n\nThe subject must remain connected to the original scene and retain natural proportions. Prioritize adjusting the letter placement and framing. Do not unnaturally stretch the head or neck, distort the body, or create floating objects. Keep the letters only partially obscured so the word remains legible.\n\nFinish the entire poster as one continuous visual. Use the subject’s outlines, lighting, background colors, and halftone dot density to create a natural transition between the photo and the negative space between the letters and around the subject. Avoid compositing that looks like a rectangle split into upper and lower sections, straight boundaries, white edges from cutouts, and unnatural gradients.\n\nChoose the color of the large letters from colors present in the original photo, such as flower petals, fruit, branches and leaves, walls, feathers, or water. Harmonize it with the dominant colors across the image while ensuring sufficient legibility and contrast. It does not have to be blue. Use a darker shade of the same color family for the short poem and labels for details.\n\nWhile emphasizing the mood created by the lighting and colors in keeping with the original photo, preserve its distinctive characteristics and recognizability.\n\nAdd fine, densely packed, clearly visible circular color printing halftone dots within the large letters and the stylized photo. You may introduce slight misregistration in the cyan, magenta, yellow, and other ink dots. Make the dots dense in dark areas and sparse in light areas.\n\nFinish the whole image to resemble vintage magazine color halftone printing, rather than merely looking like noise or scratches. Preserve the realistic photographic texture of the subject, and keep the off-white negative space at the top relatively clean.\n\nIn the upper right, place a thumbnail of the original photo measuring approximately 15–18% of the image width. Display the entire original photo without cropping or color correction, maintaining its aspect ratio. Add a thin border and an accurate “ORIGINAL” label, positioning it so it does not overlap the poem or subject.\n\nFinish the overall design as understated, refined, and poetic. Ensure the English text is accurate, and do not add unnecessary titles, new watermarks, or unrelated decorations.\n\nOutput only one finished poster. Do not present it as a collage or mockup."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/poetic-vintage-halftone-poster.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "Using the uploaded photo, create a poetic, vintage print-style poster in a vertical 3:4 aspect ratio",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/poetic-vintage-halftone-poster.png",
+        "postId": null,
+        "publishedAt": "2026-12-05",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "1ccd88137b563d69993c8f2468d8aa04e07b962cd4f2a7b2fbe321374dda1780",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/poetic-vintage-halftone-poster.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/poetic-vintage-halftone-poster.png",
+          "collectedAt": "2026-12-05T03:34:22.075626Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual ChatGPT output; SHA-256 matched original after Adobe transfer; public HTTP unchecked until published. Subject overlaps lettering, but hair does not clearly extend above the tops of the letters.",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "reference-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan of all 2173 records found no matches. Top trigram candidates and related poster layouts reviewed: split photo/illustration, watercolor journal and Baroque frame concepts are distinct from continuous halftone typography composition."
+        }
+      }
+    }
+  },
+  {
+    "id": "manual-long-exposure-ribbon-poster",
+    "title": {
+      "en": "Long-Exposure Color Ribbon Diptych Poster",
+      "zh": "长曝光流动色带双联海报"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "reference-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "以我上传的照片为参考，制作一张 3:4 竖版海报，上下各约一半。上半幅保留原照的机位、构图和光线，画面清晰。下半幅延续同一个人、同一套衣服和同一个动作。眼睛、笑容、手势或关键道具保留细节，发梢、衣摆和背景逐渐柔化。从服饰、道具和环境反光中选两到三种主色，让色带沿风向、动作或反光方向延伸。用宽窄、浓淡不同的色带做出长曝光感。动作附近保留浓色和轮廓，远处渐淡，融进浅色背景。允许少量拖影掠过衣料和前景，在五官、手指和主道具旁控制模糊。在下半幅浅色留白写「[标题]」和「[短副标题]」，主副标题你来生成。主标题用纤细斜体，位置随人物重心调整。左下写「Lim设计」，右下写「CoderLim Design」。"
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/long-exposure-ribbon-poster.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "以我上传的照片为参考，制作一张 3:4 竖版海报，上下各约一半。上半幅保留原照的机位、构图和光线，画面清晰。下半幅延续同一个人、同一套衣服和同一个动作。眼睛、笑容、手势或关键道具保留细节，发梢、衣摆和",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/long-exposure-ribbon-poster.png",
+        "postId": null,
+        "publishedAt": "2026-12-07",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "cab3b3eff322c936b27b9e4b64dc2309e5025446a534851a68221ea2a9302f3d",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/long-exposure-ribbon-poster.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/long-exposure-ribbon-poster.png",
+          "collectedAt": "2026-12-07T15:50:00Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual ChatGPT output; SHA-256 matched after Adobe transfer. Source photo has no person, so generation adapted the person-specific directions to the snowy hill, pavilion, trees and road rather than inventing a person. Original supplied prompt is retained verbatim. Public HTTP unchecked until published.",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "reference-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt scan across 2174 existing records found no match. Highest trigram candidates and related split poster designs use typography cutouts or torn-paper displacement, distinct from long-exposure ribbons."
+        }
+      },
+      "ownerSuppliedExamples": {
+        "date": "2026-12-08",
+        "model": "ChatGPT Image",
+        "promptPath": "docs/afterglow-diptych-chatgpt-example.md",
+        "relationship": "same-template-owner-supplied-soft-afterglow-variant",
+        "rights": "unknown",
+        "images": [
+          {
+            "path": "data/media/manual/golden-hour-afterglow-diptych.png",
+            "role": "output",
+            "sha256": "feeae214150b74e23801ae7da6c8bb5ff84ccaf9b9c3ff6c2f26fea6b34dc510"
+          }
+        ],
+        "verification": "Actual ChatGPT output; SHA-256 matched after Adobe transfer. Original canonical prompt, source previews and featured selection unchanged. See promptPath for complete variant and output limitations."
+      }
+    }
+  },
+  {
+    "id": "manual-miniature-christmas-city-travel-poster",
+    "title": {
+      "en": "Miniature Christmas City Travel Poster",
+      "zh": "圣诞微缩城市旅行海报"
+    },
+    "type": "generation",
+    "category": "posters",
+    "inputMode": "text-to-image",
+    "status": "index-only",
+    "prompt": {
+      "original": "Create a beautifully detailed miniature Christmas world inspired by [石家庄]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.\n\nPLACE IDENTITY\n\nIncorporate authentic elements that make [PLACE NAME] instantly recognisable:\n\n* Famous landmarks and distinctive architecture.\n* Local culture, traditions and regional details.\n* Authentic buildings, streets and landscapes.\n* Traditional festive customs where applicable.\n* Subtle regional or national flag details.\n* Tiny people enjoying the Christmas atmosphere.\n\nCHRISTMAS ELEMENTS\n\nInclude beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.\n\nEDITORIAL DESIGN\n\nAt the top, write the destination name in elegant vintage typography:\n\n“CHRISTMAS IN [PLACE NAME]”\n\nAdd a delicate handwritten subtitle:\n\n“A Little Winter Magic From [PLACE NAME]”\n\nInclude vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.\n\nART STYLE\n\nExquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.\n\nUse a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.\n\nFINAL PRESENTATION\n\nPremium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.\n\nFORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture."
+    },
+    "media": [],
+    "models": [
+      "ChatGPT Image"
+    ],
+    "sourcePreview": {
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/CoderLim/awesome-ai-image-prompts/main/data/media/manual/christmas-in-shijiazhuang.png",
+          "role": "output"
+        }
+      ],
+      "promptExcerpt": "Create a beautifully detailed miniature Christmas world inspired by [石家庄]. Feature its most recognis",
+      "excerptTruncated": true
+    },
+    "provenance": {
+      "originalSource": {
+        "platform": "manual",
+        "author": "CoderLim",
+        "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/christmas-in-shijiazhuang.png",
+        "postId": null,
+        "publishedAt": "2026-12-08",
+        "verification": "owner-supplied"
+      },
+      "collectedFrom": [
+        {
+          "sourceId": "manual",
+          "mode": "manual-owner-supplied",
+          "snapshotSha256": "3f7191b08309ae80122f65608fcaeac5f679315e26d5d5941470f3d4ca1a0842",
+          "repository": "CoderLim/awesome-ai-image-prompts",
+          "ref": "main",
+          "path": "data/media/manual/christmas-in-shijiazhuang.png",
+          "url": "https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/data/media/manual/christmas-in-shijiazhuang.png",
+          "collectedAt": "2026-12-08T00:59:55.266Z"
+        }
+      ]
+    },
+    "rights": {
+      "prompt": "unknown",
+      "media": "unknown"
+    },
+    "sourceMeta": {
+      "model": "ChatGPT Image",
+      "textReview": "complete",
+      "visualReview": "pending",
+      "pairing": "owner-supplied-output",
+      "imageVerification": "Actual ChatGPT output for Shijiazhuang; SHA-256 matched after Adobe transfer. Illustrative composite of regional landmarks and imagined festivities, not a geographically accurate scene. Public HTTP unchecked until published. Original prompt preserved verbatim, including city placeholders.",
+      "review": {
+        "qualityStatus": "recommended",
+        "classificationConfidence": "high",
+        "classificationMethod": "owner-directed-import",
+        "inputMode": "text-to-image",
+        "category": "posters"
+      },
+      "publicationReview": {
+        "reviewer": "Owner-directed direct import",
+        "duplicate": {
+          "status": "cleared",
+          "evidence": "Exact normalized prompt and ID scan across 2175 records found no match; Christmas world and postcard phrase search found no matching template. Existing vintage city travel poster uses flat retro lithographic collage, distinct from this snowy festive watercolor miniature scene."
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "generation": [
+    "portraits",
+    "avatars",
+    "illustrations",
+    "products",
+    "posters",
+    "characters",
+    "architecture",
+    "infographics",
+    "logos",
+    "travel",
+    "ui-mockups",
+    "comics-storyboards",
+    "creative-art",
+    "other"
+  ],
+  "editing": [
+    "restyle",
+    "portrait-editing",
+    "outfit-change",
+    "hair-makeup",
+    "background-change",
+    "object-removal",
+    "object-replacement",
+    "text-editing",
+    "restoration",
+    "enhancement",
+    "composition",
+    "expansion",
+    "other"
+  ],
+  "unclassified": [
+    "other"
+  ]
+}

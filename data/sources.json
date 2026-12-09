@@ -1,0 +1,81 @@
+[
+  {
+    "id": "freestylefly",
+    "repository": "freestylefly/awesome-gpt-image-2",
+    "ref": "main",
+    "paths": [
+      "docs/gallery-part-1.md",
+      "docs/gallery-part-2.md"
+    ],
+    "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+    "license": "MIT (repository-authored material; third-party rights separate)"
+  },
+  {
+    "id": "evolink",
+    "repository": "Evolink-AI/awesome-gpt-image-2-6-prompts-and-api",
+    "ref": "codex/gpt-image-2-5-prompts",
+    "paths": [
+      "cases/portraits.md",
+      "cases/character-sheets.md",
+      "cases/illustration.md",
+      "cases/advertising.md",
+      "cases/travel-journals.md",
+      "cases/editing.md",
+      "cases/sequential-art.md",
+      "cases/gpt-image-2-6.md"
+    ],
+    "url": "https://github.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api",
+    "license": "CC BY 4.0 (repository-authored documentation only)"
+  },
+  {
+    "id": "prompthero",
+    "url": "https://prompthero.com/",
+    "mode": "manual-collector-export",
+    "license": "Per creator / platform terms",
+    "discoveryFile": "data/discovery/prompthero.json",
+    "snapshotSha256": "5b6ec3ba2250eeed1e839b3070b829e07609396f2c3da9710a0262e196571854"
+  },
+  {
+    "id": "vcl",
+    "repository": "kondasviktor/vcl-ai-image-prompts",
+    "ref": "main",
+    "paths": [
+      "hf-dataset/recipes.jsonl"
+    ],
+    "mode": "manual-licensed-snapshot",
+    "url": "https://github.com/kondasviktor/vcl-ai-image-prompts",
+    "license": "CC BY 4.0 (prompt recipes, catalog and example images)",
+    "licenseEvidence": "https://github.com/kondasviktor/vcl-ai-image-prompts/blob/695e086fc3043c0ca39f1ad2b33fdcf3b94a35b4/LICENSE-DATA",
+    "snapshot": "695e086fc3043c0ca39f1ad2b33fdcf3b94a35b4"
+  },
+  {
+    "id": "aweniai",
+    "url": "https://x.com/AWENIAI",
+    "mode": "manual-collector-export",
+    "license": "Per creator / platform terms",
+    "snapshotSha256": "4271663685af66a064e2b11da4f503493dea775306f5d029e32902c3401c030c",
+    "platform": "x",
+    "username": "AWENIAI"
+  },
+  {
+    "id": "sipteaandcoffee",
+    "platform": "x",
+    "username": "sipteaandcoffee",
+    "url": "https://x.com/sipteaandcoffee",
+    "mode": "manual-collector-export",
+    "license": "Per creator / platform terms",
+    "snapshotSha256": "8f04638b7ce87c54954e75b089b02743850269bd5c9bc545039d4e8024cf4a84",
+    "snapshotSha256s": [
+      "8f04638b7ce87c54954e75b089b02743850269bd5c9bc545039d4e8024cf4a84"
+    ]
+  },
+  {
+    "id": "manual",
+    "repository": "CoderLim/awesome-ai-image-prompts",
+    "ref": "main",
+    "mode": "manual-owner-supplied",
+    "url": "https://github.com/CoderLim/awesome-ai-image-prompts",
+    "license": "Owner-supplied; prompt original author not independently established",
+    "mediaPath": "data/media/manual"
+  }
+]
