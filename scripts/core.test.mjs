@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {parse,merge,render,displayImages} from './core.mjs';
+import {parse,merge,render,displayImages,readmeModel,selectReadmeFeatured} from './core.mjs';
 const source={id:'freestylefly',repository:'owner/repo',ref:'main'},sha='a'.repeat(40);
 const fixture='<a name="case-1"></a>\n### 例 1：人像\n\n![Preview](../data/images/case1.jpg)\n\n**来源：** [@example](https://x.com/example/status/123)\n\n```text\nA prompt\n```\n';
 test('extract image, prompt preview and attribution',()=>{const [r]=parse(source,'docs/gallery-part-1.md',sha,fixture);assert.equal(r.provenance.originalSource.postId,'123');assert.equal(r.sourcePreview.images[0].url,'https://raw.githubusercontent.com/owner/repo/'+sha+'/data/images/case1.jpg');assert.equal(r.sourcePreview.promptExcerpt,'A prompt');assert.equal(r.prompt.original,'A prompt');});
@@ -60,6 +60,29 @@ test('manual README features replace automatic previews, preserve order and cate
  assert(!empty.includes('<table>'));assert(empty.includes('## Browse by category'));
  const many=Array.from({length:35},(_,i)=>mk('f'+i,i%2?'reference':'generation'));
  const capped=render([],many,taxonomy,many.map(r=>r.id))['README.md'];
- assert.equal((capped.match(/<table>/g)??[]).length,10);
- assert.equal((capped.match(/https:\/\/example\.com\/f\d+\.jpg/g)??[]).length,30);
+ assert.equal((capped.match(/<table>/g)??[]).length,4);
+ assert.equal((capped.match(/https:\/\/example\.com\/f\d+\.jpg/g)??[]).length,12);
+});
+
+test('README prioritizes source-labeled Nano Banana 3 then related image models without inferring verification',()=>{
+ const [base]=merge(parse(source,'docs/gallery-part-1.md',sha,fixture));
+ const mk=(id,model,category='portraits')=>({...base,id,category,title:{en:id},sourceMeta:{model},sourcePreview:{...base.sourcePreview,images:[{role:'output',url:'https://example.com/'+id+'.jpg'}]}});
+ const unrelated=mk('other','FLUX'), related=mk('related','Nano Banana 2'), exact=mk('exact','Nano Banana 3'), unknown=mk('unknown',''), pro=mk('pro','gemini-3-pro-image','posters');
+ const rows=[unrelated,related,exact,unknown,pro];
+ assert.equal(readmeModel(pro).rank,1);
+ assert.equal(readmeModel(exact).rank,2);
+ assert.deepEqual(selectReadmeFeatured(rows,[unrelated],['other']).map(r=>r.id),['exact','related','pro']);
+ assert.deepEqual(selectReadmeFeatured(rows,[related],[]),[]);
+ const out=render([],rows,{generation:['portraits','posters']},['other']);
+ for(const name of ['README.md','README.zh-CN.md']){
+  assert(out[name].includes('https://example.com/exact.jpg'));
+  assert(out[name].includes('https://example.com/related.jpg'));
+  assert(!out[name].includes('https://example.com/other.jpg'));
+  assert(out[name].includes('utm_campaign=awesome-nano-banana-3-prompts'));
+ }
+ assert(out['README.md'].includes('not evidence of Nano Banana 3 testing'));
+ assert(out['README.md'].startsWith('# Awesome Nano Banana 3 Prompts\n\n'));
+ assert(out['README.md'].includes('\n## How to Use\n\n'));
+ assert(out['README.zh-CN.md'].includes('\n## 使用方法\n\n'));
+ assert(out['generation/portraits.md'].includes('https://example.com/other.jpg'));
 });
